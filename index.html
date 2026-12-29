@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaffar Ansari | Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <div class="logo-placeholder" title="Replace with assets/logo.png">GA</div>
+        <span class="brand-name">Gaffar Ansari</span>
+      </div>
+
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation">&#9776;</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="greeting">Hello, I am</p>
+          <h1>Gaffar Ansari</h1>
+          <h2>First-Year B.Tech CSE, Semester I</h2>
+          <p class="university">Indira University</p>
+          <p class="intro">I am a student with hobbies in sports.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">View Mini-Project</a>
+            <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="./profile.webp" alt="Gaffar Ansari" class="profile-photo">
+      
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+          <p>
+            I am currently pursuing my <strong>First-Year B.Tech in Computer Science and Engineering (Semester I)</strong> at <strong>Indira University</strong>.
+          </p>
+          <p>
+            Outside of my academic coursework in programming and technology, I am a student with hobbies in sports, which helps me stay disciplined, focused, and energetic in my daily learning routine.
+          </p>
+          <div class="social-links">
+            <a href="https://github.com/GaffarAnsari" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub Profile</a>
+            <a href="https://www.linkedin.com/in/gaffar-ansari-84bbb8448" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>C Programming</h3>
+            <p>Foundational programming concepts, logic building, and structured coding.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Generative AI</h3>
+            <p>Understanding and utilizing AI tools to assist with learning and problem-solving.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Digital Productivity Tools</h3>
+            <p>Organizing workflows, documentation, and daily academic schedules effectively.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Assigned Mini-Project</h2>
+
+        <div class="project-showcase">
+          <div class="project-details">
+            <span class="badge">Semester I Mini-Project</span>
+            <h3>AI Study &amp; Exam Preparation Assistant</h3>
+            <p class="project-desc">
+              An intelligent study companion that helps students summarize notes,
+              create quizzes and mock tests, understand difficult concepts, and
+              organize their revision with a personalized study plan.
+            </p>
+          </div>
+
+          <div class="project-media-grid">
+            <div class="media-box project-media-item">
+              <h4>Project Poster</h4>
+              <img
+                src="./project-poster.webp"
+                alt="AI Study and Exam Preparation Assistant project poster"
+                class="project-poster"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="media-box project-media-item">
+              <h4>Project Logo</h4>
+              <img
+                src="./project-logo.webp"
+                alt="AI Study and Exam Preparation Assistant project logo"
+                class="project-logo"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="media-box project-media-item project-video-item">
+              <h4>Project Demonstration Video</h4>
+              <video class="project-video" controls preload="metadata">
+                <source src="./project-video.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+              </video>
+              <p class="media-caption">Watch the demonstration of the project.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="empty-state-card">
+          <p>Currently focusing on Semester I coursework and skill development.</p>
+          <p class="sub-note"><em>Earned certificates and workshop credentials will be updated here as completed.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="privacy-notice">
+          Your name, email address and message will be submitted to Google Apps Script
+          and stored in a private Google Spreadsheet. An email notification will be
+          attempted for the website owner. Please do not include passwords or other
+          sensitive personal information.
+        </p>
+
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://script.google.com/macros/s/AKfycbym_q1SFPJ9nY1oKqTtztIupOWiIYdjhcYx7jYGdPKF8fuy1gybyM0lWrWxqmf6onGv/exec"
+          method="POST"
+          target="_blank"
+          accept-charset="UTF-8"
+        >
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              minlength="2"
+              maxlength="100"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              autocomplete="email"
+              maxlength="254"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Write your message here..."
+              minlength="5"
+              maxlength="5000"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Gaffar Ansari. First-Year B.Tech CSE, Indira University.</p>
+      <div class="footer-links">
+        <a href="https://github.com/GaffarAnsari" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>|</span>
+        <a href="https://www.linkedin.com/in/gaffar-ansari-84bbb8448" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
